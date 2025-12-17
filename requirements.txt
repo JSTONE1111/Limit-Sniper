@@ -31,7 +31,7 @@ pwinput==1.0.2
 pycryptodome==3.11.0
 pyrsistent==0.18.0
 pywin32==302; sys_platform == 'win32'
-requests==2.26.0
+requests==2.32.4
 rlp==2.0.1
 six==1.16.0
 toolz==0.11.2
